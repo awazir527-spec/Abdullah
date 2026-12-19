@@ -1,0 +1,6 @@
+{
+  "name": "Light Wars AR – Abdullah Edition",
+  "description": "A 3D augmented reality sci-fi first-person shooter with live camera passthrough, tactical arena fallback, 5 upgradable weapons, 4 enemy classes, 20 progressive missions, and 5 game modes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
